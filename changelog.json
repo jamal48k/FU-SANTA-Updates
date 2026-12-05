@@ -1,0 +1,18 @@
+
+{
+  "app_name": "FU SANTA",
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "version_code": 1,
+      "release_date": "2026-12-05",
+      "title": "Initial Release",
+      "notes_bn": [
+        "FU SANTA-এর প্রথম রিলিজ।"
+      ],
+      "notes_en": [
+        "Initial release of FU SANTA."
+      ]
+    }
+  ]
+}

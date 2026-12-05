@@ -1,5 +1,11 @@
 {
-  "latest_version": "1.6",
-  "version_code": 6,
-  "apk_url": "https://github.com/jamal48k/FU-SANTA-Updates/releases/download/V1.6/fusanta.apk"
+  "latest_version": "2.0",
+  "version_code": 3,
+  "apk_url": "https://github.com/jamal48k/FU-SANTA-Updates/releases/download/2.0/Untitled.app.2.apk",
+  "mandatory": false,
+  "release_notes": [
+    "Improved dashboard",
+    "Bug fixes",
+    "Performance improvements"
+  ]
 }

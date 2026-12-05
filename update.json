@@ -1,22 +1,8 @@
 
 {
   "app_name": "FU SANTA",
-  "package_name": "REPLACE_WITH_REAL_PACKAGE_NAME",
-  "latest_version": "1.0.0",
-  "version_code": 1,
-  "minimum_supported_version": 1,
-  "mandatory": false,
-  "release_date": "2026-12-05",
-  "title": "FU SANTA",
-  "description_bn": "FU SANTA-এর নতুন আপডেট।",
-  "description_en": "FU SANTA application update.",
-  "apk_url": "",
-  "sha256": "",
-  "file_size": 0,
-  "release_notes_bn": [
-    "প্রথম ভার্সন"
-  ],
-  "release_notes_en": [
-    "Initial release"
-  ]
+  "latest_version": "1.0.1",
+  "version_code": 2,
+  "apk_url": "PASTE_NEW_APK_DOWNLOAD_URL_HERE",
+  "mandatory": false
 }

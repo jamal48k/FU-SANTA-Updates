@@ -1,11 +1,10 @@
 {
-  "latest_version": "1.0.5",
+  "latest_version": "1.0.6",
   "version_code": 5,
-  "apk_url": "https://github.com/jamal48k/FU-SANTA-Updates/releases/download/V2.0/Untitled.app.2.apk",
+  "apk_url": "https://github.com/jamal48k/FU-SANTA-Updates/releases/download/V1.0.6/Untitled.app.2.apk",
   "mandatory": false,
   "release_notes": [
-    "Improved dashboard",
-    "Bug fixes",
-    "Performance improvements"
+    "Bug fixes 90% , added new operator , and smoother version switch"
+    
   ]
 }

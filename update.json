@@ -1,8 +1,9 @@
-
 {
-  "app_name": "FU SANTA",
   "latest_version": "1.0.3",
   "version_code": 3,
-  "apk_url": "https://github.com/jamal48k/FU-SANTA-Updates/releases/download/V1.0.3/Untitled.app.2.apk",
-  "mandatory": false
+  "apk_url": "https://github.com/jamal48k/FU-SANTA-Updates/releases/download/V1.0./Untitled.app.2.apk",
+  "mandatory": false,
+  "release_notes": [
+    "Bug fixes",
+     ]
 }

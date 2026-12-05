@@ -1,16 +1,5 @@
 {
-  "latestVersion": "1.5",
-  "versionCode": 6,
-  "releaseDate": "2026-12-06",
-  "downloadUrl": "https://github.com/jamal48k/FU-SANTA-Updates/releases/download/V1.5/fusanta1.5.apk",
-  "updateAvailable": true,
-  "forceUpdate": false,
-  "title": "FU SANTA Update",
-  "description": "Latest improvements and bug fixes.",
-  "whatsNew": [
-    "Improved dashboard",
-    "killed 90% bugs",
-    "no virus 🦠",
-    "Performance improvements"
-  ]
+  "latest_version": "1.5",
+  "version_code": 5,
+  "apk_url": "https://github.com/jamal48k/FU-SANTA-Updates/releases/download/V1.5/fusanta1.5.apk"
 }

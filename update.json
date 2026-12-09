@@ -1,10 +1,10 @@
 {
-  "latest_version": "1.0.6",
-  "version_code": 7,
-  "apk_url": "https://github.com/jamal48k/FU-SANTA-Updates/releases/download/V1.0.6/Untitled3.app.2.apk",
+  "latest_version": "1.0.9",
+  "version_code": 10,
+  "apk_url": "https://github.com/jamal48k/FU-SANTA-Updates/releases/download/V1.0.9/109.apk",
   "mandatory": false,
   "release_notes": [
-    "BUG FIX 60% , VIRUS KILL 90% , Added futures in settings , added voice , added game zone , game mode"
+    "BUG FIX 80% , VIRUS KILL 90% "
     
   ]
 }
